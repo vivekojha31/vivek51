@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="project.css">
+ 
+</head>
+<body>
+
+     
+
+  <div class="container">
+    <h1>Expense Tracker 💸</h1>
+
+    <div class="form-box">
+      <h2>Add Expense</h2>
+      <form id="expenseForm">
+        <input type="number" id="amount" placeholder="Amount (₹)" required>
+        <select id="category" required>
+          <option value="">Select Category</option>
+          <option>Food</option>
+          <option>Travel</option>
+          <option>Shopping</option>
+          <option>Bills</option>
+        </select>
+        <input type="date" id="date" required>
+        <input type="text" id="note" placeholder="Note (optional)">
+        <button type="submit">Add Expense</button>
+      </form>
+    </div>
+
+    <h2>Expenses List</h2>
+    <table id="expenseTable">
+    
+      <tr>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Date</th>
+        <th>Note</th>
+        <th>Delete</th>
+      </tr>
+    </table>
+
+  </div>
+
+  <script src="project.js"></script>
+</body>
+</html>
